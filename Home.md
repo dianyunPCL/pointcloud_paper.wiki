@@ -5,4 +5,4 @@ Welcome to the pointcloud_paper wiki!
 
 2. Vision Course 文件下是点云PCL微信公众号发布的谭平教授与浙江大学合作的一系列三维视觉课程的PPT，内容涵盖了标定、多视图几何、SLAM等多个方面。
 
-3.VoteNet_2019 是翻译小组的小伙伴的翻译作品。
+3. VoteNet_2019 是翻译小组的小伙伴的翻译作品。
